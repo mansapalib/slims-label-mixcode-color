@@ -6,6 +6,19 @@ Dikembangkan lebih lanjut oleh **MANSAPA Iqra' Labs** dari karya awal [Drajat Ha
 
 ---
 
+## 🖼️ Pratinjau Plugin
+
+### 1. Menu Utama
+![Menu Utama](docs/preview-menu-utama.jpg "Menu Utama")
+
+### 2. Pengaturan Label
+![Pengaturan Label](docs/preview-pengaturan-label.jpg "Pengaturan Label")
+
+### 3. Pemilihan Warna
+![Pemilihan Warna](docs/preview-pemilihan-warna.jpg "Pemilihan Warna")
+
+---
+
 ## ✨ Fitur Utama
 
 1. **Identitas Nama & Sub-nama Perpustakaan**
@@ -41,6 +54,7 @@ Dikembangkan lebih lanjut oleh **MANSAPA Iqra' Labs** dari karya awal [Drajat Ha
        ├── helpers.php
        ├── action/
        ├── assets/
+       ├── docs/
        ├── pages/
        ├── template/
        ├── LICENSE
