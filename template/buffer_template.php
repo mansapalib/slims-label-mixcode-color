@@ -3,7 +3,7 @@ isDirect();
 
 // set path
 $assetPath = SWB . 'plugins/' . pluginDirName();
-$assetVersion = '20261207d';
+$assetVersion = '20261209b';
 ?>
 <!DOCTYPE html>
 <html lang="id">

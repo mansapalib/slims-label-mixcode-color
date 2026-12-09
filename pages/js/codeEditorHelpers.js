@@ -137,6 +137,13 @@ export const codeEditorMixin = {
         }
     },
     methods: {
+        rangeTrackStyle(val, min, max) {
+            const num = toNum(val, min);
+            const span = max - min;
+            const pct = span > 0 ? Math.max(0, Math.min(100, ((num - min) / span) * 100)) : 0;
+            return { '--lbc-range-pct': pct.toFixed(1) + '%' };
+        },
+
         step(field, delta, min = -50, max = null) {
             this.form[field] = clampStep(this.form[field], delta, min, max);
         },

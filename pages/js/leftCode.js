@@ -3,7 +3,7 @@
  * @desc Label Kiri (Left Barcode) Customizer Component
  */
 
-import { codeEditorMixin, toNum } from './codeEditorHelpers.js?v=20261207b';
+import { codeEditorMixin, toNum } from './codeEditorHelpers.js?v=20261209b';
 
 const template = `
 <div class="space-y-6 max-w-7xl mx-auto pb-16">
@@ -63,7 +63,7 @@ const template = `
                             <span class="lbc-measure">{{ form.widthBox }} em</span>
                         </div>
                         <div class="flex items-center gap-2">
-                            <input type="range" v-model.number="form.widthBox" min="12" max="32" step="0.5" class="flex-1 lbc-range" />
+                            <input type="range" v-model.number="form.widthBox" min="12" max="32" step="0.5" class="flex-1 lbc-range" :style="rangeTrackStyle(form.widthBox, 12, 32)" />
                             <div class="lbc-stepper">
                                 <button type="button" @click="step('widthBox', -0.5, 10, 40)" class="lbc-stepper-btn" aria-label="Kurangi lebar">-</button>
                                 <input type="number" v-model.number="form.widthBox" step="0.5" aria-label="Lebar label total" />
@@ -78,7 +78,7 @@ const template = `
                             <span class="lbc-measure">{{ form.heightBox }} em</span>
                         </div>
                         <div class="flex items-center gap-2">
-                            <input type="range" v-model.number="form.heightBox" min="6" max="20" step="0.5" class="flex-1 lbc-range" />
+                            <input type="range" v-model.number="form.heightBox" min="6" max="20" step="0.5" class="flex-1 lbc-range" :style="rangeTrackStyle(form.heightBox, 6, 20)" />
                             <div class="lbc-stepper">
                                 <button type="button" @click="step('heightBox', -0.5, 5, 30)" class="lbc-stepper-btn" aria-label="Kurangi tinggi">-</button>
                                 <input type="number" v-model.number="form.heightBox" step="0.5" aria-label="Tinggi label total" />
@@ -94,7 +94,7 @@ const template = `
                             <span class="lbc-measure">{{ form.widthBarcodeBox }} px</span>
                         </div>
                         <div class="flex items-center gap-2">
-                            <input type="range" v-model.number="form.widthBarcodeBox" min="80" max="200" step="2" class="flex-1 lbc-range" />
+                            <input type="range" v-model.number="form.widthBarcodeBox" min="80" max="200" step="2" class="flex-1 lbc-range" :style="rangeTrackStyle(form.widthBarcodeBox, 80, 200)" />
                             <div class="lbc-stepper">
                                 <button type="button" @click="step('widthBarcodeBox', -2, 80, 200)" class="lbc-stepper-btn" aria-label="Kurangi area kode">-</button>
                                 <input type="number" v-model.number="form.widthBarcodeBox" step="2" aria-label="Lebar area kode" />

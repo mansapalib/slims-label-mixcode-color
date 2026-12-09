@@ -4,11 +4,11 @@
  */
 
 // Load modular components (versioned for reliable cache busting on deployment)
-import Settings from './../../pages/js/subSettings.js?v=20261207d';
-import Rightcode from './../../pages/js/rightCode.js?v=20261207d';
-import Leftcode from './../../pages/js/leftCode.js?v=20261207d';
-import Bothcode from './../../pages/js/bothCode.js?v=20261207d';
-import Selectcolor from './../../pages/js/selectColor.js?v=20261207d';
+import Settings from './../../pages/js/subSettings.js?v=20261209b';
+import Rightcode from './../../pages/js/rightCode.js?v=20261209b';
+import Leftcode from './../../pages/js/leftCode.js?v=20261209b';
+import Bothcode from './../../pages/js/bothCode.js?v=20261209b';
+import Selectcolor from './../../pages/js/selectColor.js?v=20261209b';
 
 // Root Vue Application
 const app = new Vue({

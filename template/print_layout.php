@@ -191,14 +191,14 @@ ob_start();
                 padding: 0 16px;
                 border-radius: 8px;
                 border: 0;
-                background: #18181b;
+                background: #1d4ed8;
                 color: #ffffff;
                 font-size: 13px;
                 font-weight: 500;
                 cursor: pointer;
             }
             .lbc-print-btn:hover {
-                background: #27272a;
+                background: #1e40af;
             }
 
             @media print {

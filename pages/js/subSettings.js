@@ -35,28 +35,28 @@ const template = `
 
     <!-- 0. Identitas Label Perpustakaan -->
     <div class="lbc-card p-6">
-        <div class="flex items-start justify-between flex-wrap gap-3 mb-4">
+        <div class="flex items-center justify-between flex-wrap gap-3 pb-4 mb-4 border-b border-hairline">
             <div>
                 <h3 class="text-sm font-medium text-primary m-0">Identitas label perpustakaan</h3>
                 <p class="text-xs text-muted mt-1 mb-0">Nama perpustakaan dan sub-nama opsional pada pita atas label punggung buku</p>
             </div>
-            <div class="flex items-center gap-2">
+            <div class="flex items-center gap-2 shrink-0">
                 <button type="button" @click="fillFromSlims" class="lbc-btn lbc-btn-secondary lbc-btn-sm">Isi dari SLiMS</button>
                 <button type="button" @click="resetIdentity" class="lbc-btn lbc-btn-secondary lbc-btn-sm">Reset ke bawaan</button>
             </div>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 items-start">
             <div>
-                <label for="lbcLibraryName" class="block text-xs font-medium text-sec mb-1">
-                    Nama perpustakaan
-                </label>
+                <div class="flex items-center justify-between gap-2 mb-2" style="min-height: 24px;">
+                    <label for="lbcLibraryName" class="text-xs font-medium text-sec m-0">Nama perpustakaan</label>
+                </div>
                 <input id="lbcLibraryName" type="text" v-model="form.libraryName" maxlength="80" :placeholder="defaultLibraryName || 'Perpustakaan'" class="lbc-input w-full" />
                 <p class="text-xs text-muted mt-2 mb-0">Kosongkan untuk memakai bawaan SLiMS: <span class="font-medium text-sec">{{ defaultLibraryName || 'Perpustakaan' }}</span></p>
             </div>
             <div>
-                <div class="flex items-center justify-between gap-2 mb-1">
-                    <label for="lbcLibrarySubName" class="text-xs font-medium text-sec">Sub-nama perpustakaan</label>
+                <div class="flex items-center justify-between gap-2 mb-2" style="min-height: 24px;">
+                    <label for="lbcLibrarySubName" class="text-xs font-medium text-sec m-0">Sub-nama perpustakaan</label>
                     <span class="lbc-tag">Opsional</span>
                 </div>
                 <input id="lbcLibrarySubName" type="text" v-model="form.librarySubName" maxlength="80" :placeholder="defaultLibrarySubName || 'Contoh: Perpustakaan Kampus Utama'" class="lbc-input w-full" />
@@ -64,7 +64,7 @@ const template = `
             </div>
         </div>
 
-        <div class="mt-4 p-3 bg-raised rounded-lg border border-hairline flex items-center justify-between flex-wrap gap-3">
+        <div class="mt-4 px-4 py-3 bg-raised rounded-lg border border-hairline flex items-center justify-between flex-wrap gap-3">
             <span class="text-xs font-medium text-sec">Pratinjau pita kepala label</span>
             <div class="border border-black bg-white text-center px-4 py-1 min-w-[180px]" style="color: #18181b;">
                 <div class="text-sm font-semibold leading-tight break-words">{{ previewLibraryName }}</div>
@@ -82,8 +82,8 @@ const template = `
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
             <!-- Right -->
-            <div @click="form.template = 'right'" :class="['lbc-option-card', form.template === 'right' ? 'selected' : '']">
-                <div class="flex items-start justify-between gap-2">
+            <div @click="form.template = 'right'" :class="['lbc-option-card flex flex-col', form.template === 'right' ? 'selected' : '']">
+                <div class="flex items-center justify-between gap-2">
                     <div class="font-medium text-sm text-primary">Label kanan</div>
                     <div class="lbc-option-check">
                         <svg v-if="form.template === 'right'" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">
@@ -99,8 +99,8 @@ const template = `
             </div>
 
             <!-- Left -->
-            <div @click="form.template = 'left'" :class="['lbc-option-card', form.template === 'left' ? 'selected' : '']">
-                <div class="flex items-start justify-between gap-2">
+            <div @click="form.template = 'left'" :class="['lbc-option-card flex flex-col', form.template === 'left' ? 'selected' : '']">
+                <div class="flex items-center justify-between gap-2">
                     <div class="font-medium text-sm text-primary">Label kiri</div>
                     <div class="lbc-option-check">
                         <svg v-if="form.template === 'left'" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">
@@ -116,8 +116,8 @@ const template = `
             </div>
 
             <!-- Both -->
-            <div @click="form.template = 'both'" :class="['lbc-option-card', form.template === 'both' ? 'selected' : '']">
-                <div class="flex items-start justify-between gap-2">
+            <div @click="form.template = 'both'" :class="['lbc-option-card flex flex-col', form.template === 'both' ? 'selected' : '']">
+                <div class="flex items-center justify-between gap-2">
                     <div class="font-medium text-sm text-primary">Label dua sisi</div>
                     <div class="lbc-option-check">
                         <svg v-if="form.template === 'both'" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">
